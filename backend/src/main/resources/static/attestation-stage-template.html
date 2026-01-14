@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attestation de Stage</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 14pt;
+            line-height: 1.6;
+            color: #000;
+            background: #fff;
+            padding: 40px;
+            max-width: 210mm;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px double #000;
+            padding-bottom: 20px;
+        }
+        
+        .logo-placeholder {
+            width: 100px;
+            height: 100px;
+            border: 2px dashed #999;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10pt;
+            color: #666;
+        }
+        
+        .institution-name {
+            font-size: 18pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        
+        .institution-address {
+            font-size: 11pt;
+            color: #333;
+        }
+        
+        .title {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .title h1 {
+            font-size: 24pt;
+            text-transform: uppercase;
+            text-decoration: underline;
+            letter-spacing: 2px;
+        }
+        
+        .content {
+            margin: 30px 0;
+            text-align: justify;
+        }
+        
+        .content p {
+            margin-bottom: 20px;
+        }
+        
+        .field {
+            display: inline-block;
+            min-width: 200px;
+            border-bottom: 1px dotted #000;
+            padding: 2px 10px;
+            margin: 0 5px;
+        }
+        
+        .field.large {
+            min-width: 300px;
+        }
+        
+        .field.small {
+            min-width: 100px;
+        }
+        
+        .section {
+            margin: 25px 0;
+        }
+        
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-decoration: underline;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 15px 20px;
+            margin: 20px 0;
+        }
+        
+        .info-label {
+            font-weight: bold;
+        }
+        
+        .info-value {
+            border-bottom: 1px dotted #000;
+            min-height: 25px;
+        }
+        
+        .signatures {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 80px;
+            page-break-inside: avoid;
+        }
+        
+        .signature-box {
+            width: 45%;
+            text-align: center;
+        }
+        
+        .signature-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 12pt;
+        }
+        
+        .signature-space {
+            height: 80px;
+            border: 1px dashed #999;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10pt;
+            color: #999;
+        }
+        
+        .stamp-space {
+            height: 100px;
+            width: 100px;
+            border: 2px dashed #999;
+            border-radius: 50%;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10pt;
+            color: #999;
+        }
+        
+        .signature-name {
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        
+        .signature-role {
+            font-size: 11pt;
+            color: #333;
+        }
+        
+        .date-location {
+            text-align: right;
+            margin: 40px 0;
+        }
+        
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 10pt;
+            color: #666;
+            border-top: 1px solid #ccc;
+            padding-top: 20px;
+        }
+        
+        .note {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 30px 0;
+            font-size: 11pt;
+            font-style: italic;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+        
+        .print-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14pt;
+        }
+        
+        .print-button:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button no-print" onclick="window.print()">🖨️ Imprimer / Télécharger PDF</button>
+
+    <div class="header">
+        <div class="logo-placeholder">
+            [Logo de l'établissement]
+        </div>
+        <div class="institution-name">Université / École Supérieure</div>
+        <div class="institution-address">
+            Adresse de l'établissement<br>
+            Téléphone: +212 XXX XXX XXX | Email: contact@etablissement.ma
+        </div>
+    </div>
+
+    <div class="title">
+        <h1>Attestation de Stage</h1>
+    </div>
+
+    <div class="content">
+        <p>
+            Je soussigné(e), <span class="field large"></span>, 
+            agissant en qualité de <span class="field">Directeur/Responsable</span> 
+            de l'établissement susmentionné, atteste par la présente que :
+        </p>
+
+        <div class="section">
+            <div class="section-title">Informations de l'Étudiant(e)</div>
+            <div class="info-grid">
+                <span class="info-label">Nom et Prénom :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Numéro d'étudiant :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Filière :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Année d'études :</span>
+                <span class="info-value"></span>
+            </div>
+        </div>
+
+        <p>
+            A effectué un stage au sein de l'entreprise :
+        </p>
+
+        <div class="section">
+            <div class="section-title">Informations du Stage</div>
+            <div class="info-grid">
+                <span class="info-label">Entreprise d'accueil :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Adresse / Ville :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Sujet du stage :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Date de début :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Date de fin :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Durée totale :</span>
+                <span class="info-value"></span>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Encadrement</div>
+            <div class="info-grid">
+                <span class="info-label">Encadrant pédagogique :</span>
+                <span class="info-value"></span>
+                
+                <span class="info-label">Encadrant en entreprise :</span>
+                <span class="info-value"></span>
+            </div>
+        </div>
+
+        <p>
+            Ce stage a été réalisé dans le cadre de la formation académique de l'étudiant(e) 
+            et conformément aux exigences du programme d'études.
+        </p>
+
+        <div class="note">
+            <strong>Note :</strong> Cette attestation est délivrée à l'intéressé(e) pour servir 
+            et valoir ce que de droit. Elle ne constitue pas une attestation de réussite 
+            ou de validation du stage.
+        </div>
+    </div>
+
+    <div class="date-location">
+        Fait à <span class="field small"></span>, le <span class="field small"></span>
+    </div>
+
+    <div class="signatures">
+        <div class="signature-box">
+            <div class="signature-title">L'Encadrant Pédagogique</div>
+            <div class="signature-space">Signature</div>
+            <div class="signature-name">_______________________</div>
+            <div class="signature-role">Nom et Prénom</div>
+        </div>
+        
+        <div class="signature-box">
+            <div class="signature-title">Le Directeur / Administrateur</div>
+            <div class="signature-space">Signature</div>
+            <div class="stamp-space">Cachet</div>
+            <div class="signature-name">_______________________</div>
+            <div class="signature-role">Nom et Prénom</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Document officiel - Attestation de Stage</p>
+        <p>© 2026 - Système de Gestion des Stages</p>
+    </div>
+</body>
+</html>

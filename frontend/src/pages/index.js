@@ -1,0 +1,12 @@
+export { default as Login } from './Login';
+export { default as Register } from './Register';
+export { default as Dashboard } from './Dashboard';
+export { default as InternshipList } from './InternshipList';
+export { default as InternshipForm } from './InternshipForm';
+export { default as InternshipDetail } from './InternshipDetail';
+export { default as UserList } from './UserList';
+export { default as UserForm } from './UserForm';
+export { default as FiliereList } from './FiliereList';
+export { default as FiliereForm } from './FiliereForm';
+export { default as Profile } from './Profile';
+export { default as Attestation } from './Attestation';
