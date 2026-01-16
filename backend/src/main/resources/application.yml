@@ -13,7 +13,7 @@ spring:
 # Firebase Configuration
 firebase:
   config-path: classpath:firebase-service-account.json
-  project-id: ${FIREBASE_PROJECT_ID:your-project-id}
+  project-id: efm-driss
 
 # JWT Configuration
 jwt:
